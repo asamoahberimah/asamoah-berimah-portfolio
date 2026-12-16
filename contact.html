@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order or contact | Sunrise Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" alt="Sunrise Bakery logo: a loaf of bread rising like the sun" width="40" height="40">
+      Sunrise Bakery
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" class="main-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button">Dark mode</button>
+  </header>
+
+  <main class="contact">
+    <section>
+      <h1>Order or ask a question</h1>
+      <p>Tell us what you want and when you will pick it up. We reply the same day.</p>
+      <form id="order-form" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <p class="error" id="name-error" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+          <p class="error" id="phone-error" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="message">What would you like to order?</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <p class="error" id="message-error" role="alert"></p>
+        </div>
+        <button class="button" type="submit">Send order</button>
+        <p id="form-success" class="success" role="status"></p>
+      </form>
+    </section>
+    <aside>
+      <h2>Visit us</h2>
+      <p>Sunrise Bakery<br>Kumasi, Ghana</p>
+      <p>Open daily<br>5 a.m. to 7 p.m.</p>
+      <p>Phone: 024 000 0000</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>Sunrise Bakery, Kumasi. Open daily, 5 a.m. to 7 p.m.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
