@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about the student, their education, interests and contact details.">
+  <title>Student Portfolio | About</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">My<span>Portfolio</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="about.html">About</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" class="theme-toggle" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-intro">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h1>About me</h1>
+      <p class="lead">A short introduction to my background, interests and the skills I am developing.</p>
+    </section>
+
+    <section class="about-layout section">
+      <article class="content-panel">
+        <h2>My background</h2>
+        <p>My name is <strong>Asamoah Berimah</strong>. I am a student at <strong>Kwame Nkrumah University of Science and Technology (KNUST)</strong>, studying <strong>Computer Engineering</strong>. I created this website to introduce myself and practise building websites with HTML, CSS and JavaScript.</p>
+        <h2>My interests</h2>
+        <p>Some of my interests include technology, learning new things, teamwork and solving everyday problems. Replace this paragraph with interests that genuinely describe you.</p>
+      </article>
+      <aside class="content-panel">
+        <h2>Skills I am developing</h2>
+        <ul class="skill-list">
+          <li>HTML and accessible page structure</li>
+          <li>CSS styling and responsive layouts</li>
+          <li>JavaScript fundamentals</li>
+          <li>Communication and teamwork</li>
+        </ul>
+        <h2>My goal</h2>
+        <p>To keep learning, build useful projects and apply my knowledge to real-world challenges.</p>
+      </aside>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">SAY HELLO</p>
+        <h2>Contact me</h2>
+        <p>Use the form below to try the JavaScript form validation.</p>
+      </div>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Enter your name">
+          <small class="error" id="name-error"></small>
+        </div>
+        <div class="form-field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+          <small class="error" id="email-error"></small>
+        </div>
+        <div class="form-field">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Write your message"></textarea>
+          <small class="error" id="message-error"></small>
+        </div>
+        <button class="button primary" type="submit">Check my message</button>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+        <p class="form-note">Demo form: it validates your entries in the browser but does not send or store messages.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span class="current-year"></span> Asamoah Berimah. Built as a student capstone project.</p>
+  </footer>
+</body>
+</html>

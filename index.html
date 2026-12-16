@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student portfolio introducing a learner, their interests, skills and goals.">
+  <title>Student Portfolio | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">My<span>Portfolio</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="about.html#contact">Contact</a>
+      <button id="theme-toggle" class="theme-toggle" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm <span>Asamoah Berimah</span>.</h1>
+        <p class="lead">I am a student who enjoys learning, solving problems and exploring technology. This website introduces me, my interests and my goals.</p>
+        <div class="button-row">
+          <a class="button primary" href="about.html">Discover more</a>
+          <a class="button secondary" href="about.html#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img class="avatar" src="images/profile.svg" alt="A profile graphic with the initials AB representing Asamoah Berimah">
+        <h2>Asamoah Berimah</h2>
+        <p>Student · Lifelong learner</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">A QUICK INTRODUCTION</p>
+        <h2>A little about me</h2>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <span class="card-icon" aria-hidden="true">📚</span>
+          <h3>Learning</h3>
+          <p>I enjoy gaining knowledge and developing practical skills through my studies.</p>
+        </article>
+        <article class="info-card">
+          <span class="card-icon" aria-hidden="true">💡</span>
+          <h3>Creating</h3>
+          <p>I like exploring ideas and turning what I learn into useful projects.</p>
+        </article>
+        <article class="info-card">
+          <span class="card-icon" aria-hidden="true">🎯</span>
+          <h3>Growing</h3>
+          <p>My goal is to keep improving, stay curious and make a positive contribution.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span class="current-year"></span> Asamoah Berimah. Built as a student capstone project.</p>
+  </footer>
+</body>
+</html>
